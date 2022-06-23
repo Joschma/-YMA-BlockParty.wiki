@@ -25,10 +25,10 @@ To open the GUI you have to option `/bp <Your_Arena>` or `/bp <Your_Arena> gui`
 
 #### The second thing to set up is the dance floor zone, it's where the block will generate and desapear under the player feet. With the stick you need to click on two block to define the area of the dance floor.  
 There are two types of dance floor:
-1. <ins>The flat</ins>  
+1. <ins>The flat</ins>:  
 The flat will have the your [custom dance floor](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor) and some default paterns  
 IMAGE
-2. <ins>The 3D</ins>  
+2. <ins>The 3D</ins>:  
 The 3D will only have randomly generated colours on a predefined structur, it does not support custom dance floors  
 IMAGE
 
