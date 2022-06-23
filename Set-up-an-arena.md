@@ -23,13 +23,15 @@ To open the GUI you have to option `/bp <Your_Arena>` or `/bp <Your_Arena> gui`
 
 `/bp <Your_Arena> lobbySpawn`
 
-#### The second thing to set up is the dance floor zone, it's where the block will generate and desapear under the player feet
+#### The second thing to set up is the dance floor zone, it's where the block will generate and desapear under the player feet. With the stick you need to click on two block to define the area of the dance floor.  
 There are two types of dance floor:
-1. The flat  
-The flat will have the your custom dance floor and some default paterns
-2. The 3d  
-The 3d will only have randomly generated colours on a predefined structur, it does not support custom dance floors
+1. <ins>The flat</ins>  
+The flat will have the your [custom dance floor](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor) and some default paterns  
+IMAGE
+2. <ins>The 3D</ins>  
+The 3D will only have randomly generated colours on a predefined structur, it does not support custom dance floors  
+IMAGE
 
-The plugin will detect automatically which type you have
+The plugin will detect automatically which type you have.  
 
 `/bp <Your_Arena> dancefloorzone`
