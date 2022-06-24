@@ -31,11 +31,11 @@ With the stick you need to click on two block to define the area of the dance fl
 There are two types of dance floor:
 1. <ins>The flat</ins>:  
 The flat will let you have your [custom dance floor](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor) and some default paterns  
-![flatDanceFloor](https://user-images.githubusercontent.com/46197750/175631284-48559610-f1ef-473c-b6f5-c9ca128c9d64.gif)
+<img src="https://user-images.githubusercontent.com/46197750/175631284-48559610-f1ef-473c-b6f5-c9ca128c9d64.gif" width="300">
 
 2. <ins>The 3D</ins>:  
 The 3D will only have randomly generated colours on a predefined structur, it does not support custom dance floors  
-![3dDanceFloor](https://user-images.githubusercontent.com/46197750/175631679-102e2a65-3f49-473a-9047-cfe4ad934c97.gif)
+<img src="https://user-images.githubusercontent.com/46197750/175631679-102e2a65-3f49-473a-9047-cfe4ad934c97.gif" width="300">
 
 
 The plugin will detect automatically which type you have  
@@ -44,19 +44,19 @@ The plugin will detect automatically which type you have
 
 ## The thing third to set up is the arena zone  
 The arena zone is the zone in which players, spectators can move. If they go out of this area they will be teleported back in. So make it big enough.  
-![arenaCuboid](https://user-images.githubusercontent.com/46197750/175647151-003ee17c-bb46-4283-b007-c1b641c38595.gif)
+<img src="https://user-images.githubusercontent.com/46197750/175647151-003ee17c-bb46-4283-b007-c1b641c38595.gif" width="300">
 
 `/bp <Your_Arena> arenazone`  
 
 ## The thing fourth to set up is the exit spawn  
 The exit spawn is where player will be teleported at once the game finished  
-![exitSpawn](https://user-images.githubusercontent.com/46197750/175651925-64d8752a-fd43-4313-819d-646e433effe3.gif)
+<img src="https://user-images.githubusercontent.com/46197750/175651925-64d8752a-fd43-4313-819d-646e433effe3.gif" width="300">
 
 
 `/bp <Your_Arena> exitspawn`
 
 ## The **last** step is to set your arena as *finished*  
-![Finish](https://user-images.githubusercontent.com/46197750/175652013-bd0c95d0-944a-4da1-a141-614ee452ae5d.gif)
+<img src="https://user-images.githubusercontent.com/46197750/175652013-bd0c95d0-944a-4da1-a141-614ee452ae5d.gif" width="300">
   
 
 `/bp <Your_Arena> finished`
