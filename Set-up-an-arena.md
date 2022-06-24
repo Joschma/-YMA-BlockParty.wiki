@@ -19,7 +19,7 @@ To open the GUI you have to option `/bp <Your_Arena>` or `/bp <Your_Arena> gui`
 <img src="https://user-images.githubusercontent.com/46197750/175427007-a068bec4-1668-4923-868f-0cd3132565eb.gif" width="300">
 
 ## The first thing you want to set up is the lobby spawn  
-This is where player will wait before the game starts
+This is where player will wait before the game starts  
 <img src="https://user-images.githubusercontent.com/46197750/175427215-6ac06e09-3754-40ef-9dce-483518ba4661.gif" width="300">
 
 `/bp <Your_Arena> lobbySpawn`
