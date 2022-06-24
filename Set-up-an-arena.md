@@ -20,12 +20,15 @@ To open the GUI you have to option `/bp <Your_Arena>` or `/bp <Your_Arena> gui`
 
 ## The first thing you want to set up is the lobby spawn  
 This is where player will wait before the game starts  
-<img src="https://user-images.githubusercontent.com/46197750/175427215-6ac06e09-3754-40ef-9dce-483518ba4661.gif" width="300">
+<img src="https://user-images.githubusercontent.com/46197750/175427215-6ac06e09-3754-40ef-9dce-483518ba4661.gif" width="300">  
 
+The player will spawn at the same location and will look at the same direction as you so be carfull  
 `/bp <Your_Arena> lobbySpawn`
 
 ## The second thing to set up is the dance floor zone  
-It's where the block will generate and desapear under the player feet. With the stick you need to click on two block to define the area of the dance floor.  
+It's where the block will generate and desapear under the player feet.  
+IMAGE_OF_MAN_DOING_IT  
+With the stick you need to click on two block to define the area of the dance floor.  
 There are two types of dance floor:
 1. <ins>The flat</ins>:  
 The flat will have the your [custom dance floor](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor) and some default paterns  
