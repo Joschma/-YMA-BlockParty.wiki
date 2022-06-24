@@ -2,8 +2,18 @@ This page is dedicated to music and songs!
 
 # Song
 ## Song provider
+The song provider is the plugin that will play the music for now there are only two: **MCJukebox** or **NoteBlockAPI**  
+<img src="https://user-images.githubusercontent.com/46197750/175647197-458daf71-92a9-44ef-8345-81705c74f312.gif" width="400">  
+`/bp <arena> songProvider`
 
 ## Song setting
+The song setting is the fact if player can vote for a song. There are only two settings: Choose or, Random  
+1. <ins>Choose</ins>:  
+    Player can use the compass to select songs from the song list
+2. <ins>Random</ins>:  
+    The music will be picked randomly from the song list
+<img src="https://user-images.githubusercontent.com/46197750/175647200-e6221a2b-5cab-44e1-a777-aa55f9e3b695.gif" width="400">  
+`/bp <arena> songSetting`
 
 # Music
 ## McJuckbox
