@@ -8,7 +8,7 @@ On this page you will find a step by step guide on how to set up your arena. Eac
 ## You need first to create an arena with the commmand `/bp create <Arena_Name>`  
 <img src="https://user-images.githubusercontent.com/46197750/175424807-505b8ea7-2d0b-44b4-9fda-5b9bc2609a2b.gif" width="300">
 
-## Then you must configure the arena. 
+## Then you must configure the arena  
 There are two ways to do it:
 1. With the GUI
 2. Through the commands
