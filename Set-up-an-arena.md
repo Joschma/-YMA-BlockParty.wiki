@@ -13,7 +13,7 @@ There are two ways to do it:
 1. With the GUI
 2. Through the commands
 
-I recommand you to pick the _first_ option but I will detail both here  
+I recommand you to pick the _first_ option but I will detail both here. Note that the uppercase and lowercase don't matter  
 To open the GUI you have to option `/bp <Your_Arena>` or `/bp <Your_Arena> gui`
 
 <img src="https://user-images.githubusercontent.com/46197750/175427007-a068bec4-1668-4923-868f-0cd3132565eb.gif" width="300">
@@ -41,4 +41,27 @@ The plugin will detect automatically which type you have
 
 `/bp <Your_Arena> dancefloorzone`
 
-#### The third to set up is the arena zone
+## The thing third to set up is the arena zone  
+The arena zone is the zone in which players, spectators can move. If they go out of this area they will be teleported back in. So make it big enough.  
+IMAGE  
+
+`/bp <Your_Arena> arenazone`  
+
+## The thing fourth to set up is the exit spawn  
+The exit spawn is where player will be teleported at once the game finished  
+IMAGE  
+
+`/bp <Your_Arena> exitspawn`
+
+## The **last** step is to set your arena as *finished*  
+IMAGE  
+
+`/bp <Your_Arena> finished`
+
+<ins>**With that you can now play!**</ins>
+
+# Optional  
+1. Custom dance floors
+2. Signs
+3. Song provider
+4. Song setting
