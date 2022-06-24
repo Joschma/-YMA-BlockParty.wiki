@@ -7,6 +7,7 @@
 * [**Set up an arena**](https://github.com/Joschma/-YMA-BlockParty/wiki/Set-up-an-arena)
 * [**Music/Song**](https://github.com/Joschma/-YMA-BlockParty/wiki/Music-Song)
 * [**Sign**](https://github.com/Joschma/-YMA-BlockParty/wiki/Signs)
+* [**Custom Dance Floor**](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor)
 
 **Contact**
 * [**Contact me**](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)
