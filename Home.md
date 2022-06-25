@@ -1,7 +1,6 @@
 Welcome to the -YMA-BlockParty wiki!
 
-Music  
-Commands  
-Other supported plugins  
-Scoreboard  
-Language
+<ins>Wiki to finish</ins>:  
+1. Music  
+2. Scoreboard  
+3. Language
