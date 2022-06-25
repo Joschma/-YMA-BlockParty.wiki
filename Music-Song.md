@@ -25,6 +25,8 @@ The song setting is the fact if player can vote for a song. There are only two s
 ### Remove music 
 
 ## BlockNoteAPI
+### Video  
+[<img src="https://user-images.githubusercontent.com/46197750/175769243-8a5149ab-5d08-45f7-a608-0d7f89154e45.png" width="300">](https://www.youtube.com/watch?v=5sMkaskw5Y8)
 ### Add music
 
 ### Remove music 
