@@ -42,11 +42,11 @@ After you have done all the changes you should do /blockparty reload
 <ins>DanceFloorFloorMaterials</ins>: All the blocks that can be put as a dance floor block  
 <ins>RoundToSpawnPowerUp</ins>: Which round power ups should spawn  
 <ins>RoundToReduceTime</ins>: Which round reduce the RemoveFloorTime  
-----------------Sound----------------
-<ins>Song Provider</ins>: The song provider is the plugin that will play the music for now there are only two</ins>: [MCJukebox](https</ins>://www.spigotmc.org/resources/mcjukebox.16024/) or [NoteBlockAPI](https</ins>://www.spigotmc.org/resources/noteblockapi.19287/)
-[Path/Link]<ins>ToMusic</ins>: Is the musics that are going to be played in the game. The music can be chosen by the player
-[Path/Link]<ins>ToStopMusic</ins>: The music that will be played when the blocks disappear
-------------Cuboid & Spawn-----------
+----------------Sound----------------  
+<ins>Song Provider</ins>: The song provider is the plugin that will play the music for now there are only two</ins>: [MCJukebox](https</ins>://www.spigotmc.org/resources/mcjukebox.16024/) or [NoteBlockAPI](https</ins>://www.spigotmc.org/resources/noteblockapi.19287/)  
+[Path/Link]<ins>ToMusic</ins>: Is the musics that are going to be played in the game. The music can be chosen by the player  
+[Path/Link]<ins>ToStopMusic</ins>: The music that will be played when the blocks disappear  
+------------Cuboid & Spawn-----------  
 These parameters should not be touched unless you know what you are doing  
------------------Other---------------
-<ins>AllowedCommands</ins>: The command that can be executed will playing  
+-----------------Other---------------  
+<ins>AllowedCommands</ins>: The command that can be executed will playing
