@@ -8,6 +8,7 @@
 * [**Music/Song**](https://github.com/Joschma/-YMA-BlockParty/wiki/Music-Song)
 * [**Sign**](https://github.com/Joschma/-YMA-BlockParty/wiki/Signs)
 * [**Custom Dance Floor**](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor)
+* [**Permission**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
 
 **Contact**
 * [**Contact me**](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)
