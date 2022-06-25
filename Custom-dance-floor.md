@@ -13,7 +13,18 @@ After you created the custom dance floor you can delete them from your minecraft
     2. Then you have to select the zone that will make your custom dance floor with the given stick.
 2. Add the custom dance floor to the arena
    1. Through the GUI
-Open the arena GUI and click 
+Open the arena GUI and click on the blaze rod. Then type the name of the custom dance floor in your chat (if you don't remember it all custom dance floor will be shown to you)
    2. With commands
+Simply execute the command `/bp <arena> customDanceFloor add <theNameOfTheCustomDanceFloor>`
 
 # Remove custom dance floor
+1. Through the GUI
+Open the arena GUI and click on the blazer powder. Then type the name of the custom dance floor in your chat (if you don't remember it all custom dance floor will be shown to you)
+2. With commands
+Simply execute the command `/bp <arena> customDanceFloor remove <theNameOfTheCustomDanceFloor>`
+
+# Create custom dance floor
+1. To create the custom dance floor you need to first execute the commmand `/bp customDanceFloor create <NameOfTheDanceFloor>`  
+2. Then you have to select the zone that will make your custom dance floor with the given stick.
+# Delete custom dance floor
+Simply execute the command `/bp customDanceFloor delete <theNameOfTheCustomDanceFloor>`
