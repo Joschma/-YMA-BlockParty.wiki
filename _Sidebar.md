@@ -10,12 +10,12 @@
 * [**Custom Dance Floor**](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor)
 * [**PlaceHolders**](https://github.com/Joschma/-YMA-BlockParty/wiki/PlaceHolders)
 * [**LeaderBoard**](https://github.com/Joschma/-YMA-BlockParty/wiki/Leaderboard)
-* [**Other Supported Plugins**](https://github.com/Joschma/-YMA-BlockParty/wiki/Other-supported-plugins)
 
 **Information**
 * [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Config)
 * [**Permission**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
 * [**Command**](https://github.com/Joschma/-YMA-BlockParty/wiki/Command)
+* [**Other Supported Plugins**](https://github.com/Joschma/-YMA-BlockParty/wiki/Other-supported-plugins)
 
 **Contact**
 * [**Contact me**](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)
