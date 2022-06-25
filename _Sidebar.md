@@ -14,6 +14,7 @@
 **Information**
 * [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Config)
 * [**Permission**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
+* [**Command**](https://github.com/Joschma/-YMA-BlockParty/wiki/Command)
 
 **Contact**
 * [**Contact me**](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)
