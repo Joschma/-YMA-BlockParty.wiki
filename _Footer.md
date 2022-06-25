@@ -1,0 +1,1 @@
+If some information is unclear or difficult to understand you can allways [contact me](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)!
