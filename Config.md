@@ -12,19 +12,19 @@ After you have done all the changes you should do /blockparty reload
 <ins>SongSetting</ins>: can be RANDOM which means that the players will not be able to chose the song. Or it can be CHOOSE which means that the players can chose what song will be played  
 <ins>ChangeTime</ins>: the Minecraft time is going to change depending on the wait lobby timer  
 <ins>SaveInventory</ins>: should the plugin save the inventory of the player and give it back at the end of the game  
-<ins>ClearInventory</ins>: 
-<ins>GiveSlimeBall</ins>: 
-<ins>HandleExp</ins>: 
-<ins>GiveDye</ins>: 
-<ins>GiveBlock</ins>: 
-<ins>AllowPVP</ins>: 
-<ins>AutoRestart</ins>: 
-<ins>EnableLightnings</ins>: 
+<ins>ClearInventory</ins>:   
+<ins>GiveSlimeBall</ins>:   
+<ins>HandleExp</ins>:   
+<ins>GiveDye</ins>:   
+<ins>GiveBlock</ins>:   
+<ins>AllowPVP</ins>:   
+<ins>AutoRestart</ins>:   
+<ins>EnableLightnings</ins>:   
 <ins>EnablePowerUps</ins>: 
-<ins>EnableFireworksOnWin</ins>: 
-<ins>AllowJoinDuringGame</ins>: 
-<ins>EnableScoreboard</ins>: 
-<ins>OnlyCustomFloors</ins>: 
+<ins>EnableFireworksOnWin</ins>:   
+<ins>AllowJoinDuringGame</ins>:   
+<ins>EnableScoreboard</ins>:   
+<ins>OnlyCustomFloors</ins>:   
 ----------------Game-----------------  
 <ins>GameModeOnDeath</ins>: when the player lose in which game mode should he be put in  
 <ins>Collision</ins>: should there be collisions between players  
