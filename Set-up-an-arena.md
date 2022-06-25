@@ -1,4 +1,5 @@
-On this page you will find a step by step guide on how to set up your arena. Each arena has there own config so you will need to do this to every arena you create
+On this page you will find a step by step guide on how to set up your arena. Each arena has there own config so you will need to do this to every arena you create.  
+Be sure to be OP or to have the [admin permission](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
 
 # Video
 [![Watch the video](https://i.ibb.co/4MVQq9s/Block-Party-Logo-With-Youtube.png)](https://youtu.be/ocy-C2QvEjc)  
