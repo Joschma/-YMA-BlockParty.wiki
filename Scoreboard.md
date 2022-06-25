@@ -1,4 +1,4 @@
-Everything of the scoreboard can be found in the Language file. Here are all the different line you can change:
+Everything of the scoreboard can be found in the [Language](https://github.com/Joschma/-YMA-BlockParty/wiki/Language) file. Here are all the different line you can change:
 
 `ScoreboardTitle: '&l&eBLOCKPARTY'`  
 `ScoreboardNumberOfPlayersText: '&f%bpm_number_of_player_playing%'`  
