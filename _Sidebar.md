@@ -17,6 +17,7 @@
 * [**Command**](https://github.com/Joschma/-YMA-BlockParty/wiki/Command)
 * [**Other Supported Plugins**](https://github.com/Joschma/-YMA-BlockParty/wiki/Other-supported-plugins)
 * [**ScoreBoard**](https://github.com/Joschma/-YMA-BlockParty/wiki/Scoreboard)
+* [**Language**](https://github.com/Joschma/-YMA-BlockParty/wiki/Language)
 
 **Contact**
 * [**Contact me**](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)
