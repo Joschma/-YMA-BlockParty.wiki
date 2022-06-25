@@ -11,7 +11,7 @@ The song provider is the plugin that will play the music for now there are only 
 ## Song setting
 The song setting is the fact if player can vote for a song. There are only two settings: **Choose** or, **Random**  
 1. <ins>Choose</ins>:  
-    Player can use the compass to select songs from the song list
+    Player can use the compass to select songs from the song list (if they have the [permission](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission))
 2. <ins>Random</ins>:  
     The music will be picked randomly from the song list
 <img src="https://user-images.githubusercontent.com/46197750/175647200-e6221a2b-5cab-44e1-a777-aa55f9e3b695.gif" width="400">  
