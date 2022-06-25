@@ -19,14 +19,24 @@ The song setting is the fact if player can vote for a song. There are only two s
 `/bp <arena> songSetting`
 
 # Music
-## McJuckbox
-### Add music
+## Stop Music
+The stop music is the music played when all block desapear under your feat. You can not add multiple stop musics. To change the stop music it's the same as what will be described next
 
-### Remove music 
-
-## BlockNoteAPI
+## For BlockNoteAPI
 ### Video  
 [<img src="https://user-images.githubusercontent.com/46197750/175769243-8a5149ab-5d08-45f7-a608-0d7f89154e45.png" width="300">](https://www.youtube.com/watch?v=5sMkaskw5Y8)
 ### Add music
+
+### Remove music  
+
+## For McJuckbox
+### Add music
+1. Host music
+Fistly you need to host music you can follow [this](https://gist.github.com/Moutard3/b925b090ab1d6d20a5d20f054bae7bca) tutorial
+2. Add the music to the arena  
+    To add the music to the arena you need to go in the arena config file and in there go in the `Sound` section then in the `LinkToMusic` section. In this section you will add the title of the music and the direct link of the music  
+
+It will look some thing like this: <img src="https://i.ibb.co/kM37fpc/song-Config.png" width="300">  
+_Do not put spaces in the name of the music_
 
 ### Remove music 
