@@ -12,5 +12,8 @@
 * [**PlaceHolders**](https://github.com/Joschma/-YMA-BlockParty/wiki/PlaceHolders)
 * [**LeaderBoard**](https://github.com/Joschma/-YMA-BlockParty/wiki/Leaderboard)
 
+**Information**
+* [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Config)
+
 **Contact**
 * [**Contact me**](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)
