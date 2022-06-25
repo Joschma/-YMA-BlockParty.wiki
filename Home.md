@@ -1,7 +1,6 @@
 Welcome to the -YMA-BlockParty wiki!
 
 Music  
-Custom dance floor  
 Leaderboard  
 Config  
 Commands  
