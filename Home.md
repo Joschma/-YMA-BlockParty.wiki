@@ -5,6 +5,5 @@ Leaderboard
 Config  
 Commands  
 Other supported plugins  
-PlaceHolders  
 Scoreboard  
 Language
