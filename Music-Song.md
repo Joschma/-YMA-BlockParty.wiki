@@ -28,7 +28,7 @@ The stop music is the music played when all block desapear under your feat. You 
 [<img src="https://user-images.githubusercontent.com/46197750/175769243-8a5149ab-5d08-45f7-a608-0d7f89154e45.png" width="300">](https://www.youtube.com/watch?v=5sMkaskw5Y8)
 
 ### <ins>For McJuckbox</ins>
-1. Host music
+1. Host music  
 Fistly you need to host music you can follow [this](https://gist.github.com/Moutard3/b925b090ab1d6d20a5d20f054bae7bca) tutorial
 2. Add the music to the arena  
     To add the music to the arena you need to go in the arena config file and in there go in the `Sound` section then in the `LinkToMusic` section. In this section you will add the title of the music and the direct link of the music  
