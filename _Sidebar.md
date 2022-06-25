@@ -9,7 +9,7 @@
 * [**Sign**](https://github.com/Joschma/-YMA-BlockParty/wiki/Signs)
 * [**Custom Dance Floor**](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor)
 * [**Permission**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
-* [PlaceHolders](https://github.com/Joschma/-YMA-BlockParty/wiki/PlaceHolders)
+* [**PlaceHolders**](https://github.com/Joschma/-YMA-BlockParty/wiki/PlaceHolders)
 
 **Contact**
 * [**Contact me**](https://github.com/Joschma/-YMA-BlockParty/wiki/Contact)
