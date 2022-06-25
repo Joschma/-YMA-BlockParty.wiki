@@ -1,5 +1,3 @@
-<ins>Custom dance floor:</ins>  
-
 ## Important information  
 **DO NOT NAME YOUR DANCE FLOOR WITH NUMBERS**  
 The custom dance floor **those not work with the 3D dance floor**
