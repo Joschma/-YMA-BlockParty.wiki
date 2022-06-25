@@ -1,6 +1,6 @@
 ## Important information  
 **DO NOT NAME YOUR DANCE FLOOR WITH NUMBERS**  
-The custom dance floor **those not work with the 3D dance floor**
+The custom dance floor _**those not work with the 3D dance floor**_  
 After you created the custom dance floor you can delete them from your minecraft world they are saved in files  
 
 ## Video
