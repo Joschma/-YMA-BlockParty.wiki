@@ -2,4 +2,3 @@ Welcome to the -YMA-BlockParty wiki! In here you will find every information you
 
 <ins>Wiki to finish</ins>:  
 1. Music (You can find every information in it)  
-2. Language
