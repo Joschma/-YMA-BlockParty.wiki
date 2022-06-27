@@ -35,7 +35,7 @@ The flat will let you have your [custom dance floor](https://github.com/Joschma/
 <img src="https://user-images.githubusercontent.com/46197750/175631284-48559610-f1ef-473c-b6f5-c9ca128c9d64.gif" width="300">
 
 2. <ins>The 3D</ins>:  
-The 3D will only have randomly generated colours on a predefined structur, it does not support custom dance floors  
+The 3D will only have randomly generated colours on a predefined structur, it does not support custom dance floors, because if the terrain evolve player can find them self stuck in blocks  
 <img src="https://user-images.githubusercontent.com/46197750/175631679-102e2a65-3f49-473a-9047-cfe4ad934c97.gif" width="300">
 
 
@@ -50,7 +50,7 @@ The arena zone is the zone in which players, spectators can move. If they go out
 `/bp <Your_Arena> arenazone`  
 
 ## The thing fourth to set up is the exit spawn  
-The exit spawn is where player will be teleported at once the game finished  
+The exit spawn is where player will be teleported once the game finished  
 <img src="https://user-images.githubusercontent.com/46197750/175651925-64d8752a-fd43-4313-819d-646e433effe3.gif" width="300">
 
 
