@@ -14,7 +14,7 @@ There are two ways to do it:
 1. With the GUI
 2. Through the commands
 
-I recommand you to pick the _first_ option but I will detail both here. Note that the uppercase and lowercase don't matter  
+I recommand you to pick the _first_ option but I will detail both here.  
 To open the GUI you have to option `/bp <Your_Arena>` or `/bp <Your_Arena> gui`
 
 <img src="https://user-images.githubusercontent.com/46197750/175427007-a068bec4-1668-4923-868f-0cd3132565eb.gif" width="300">
