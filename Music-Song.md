@@ -19,6 +19,9 @@ The song setting is the fact if player can vote for a song. There are only two s
 `/bp <arena> songSetting`
 
 # Music
+
+You can find some .nbt file [here](https://github.com/thatcraniumguy/Songs/tree/master/NBS%20files) or [here](https://github.com/astrogue/Songs) or even [here](https://github.com/drewdorris/powder-resources/tree/master/songs/songs)
+
 ## Stop Music
 The stop music is the music played when all block desapear under your feat. You can not add multiple stop musics. To change the stop music it's the same as what will be described next
 
