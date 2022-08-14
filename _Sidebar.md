@@ -13,8 +13,8 @@
 
 **Information**
 * [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Config)
-* [**Permission**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
-* [**Command**](https://github.com/Joschma/-YMA-BlockParty/wiki/Command)
+* [**Permissions**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
+* [**Commands**](https://github.com/Joschma/-YMA-BlockParty/wiki/Command)
 * [**Other Supported Plugins**](https://github.com/Joschma/-YMA-BlockParty/wiki/Other-supported-plugins)
 * [**ScoreBoard**](https://github.com/Joschma/-YMA-BlockParty/wiki/Scoreboard)
 * [**Language**](https://github.com/Joschma/-YMA-BlockParty/wiki/Language)
