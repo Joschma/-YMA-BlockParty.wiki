@@ -26,6 +26,7 @@ After you have done all the changes you should do /blockparty reload
 <ins>EnableScoreboard</ins>:   
 <ins>OnlyCustomFloors</ins>:   
 ----------------Game-----------------  
+<ins>ColourPalette</ins> A colour palette is a group of blocks that will be used for dance floor. You have to specify the round for each colour palette  
 <ins>GameModeOnDeath</ins>: when the player lose in which game mode should he be put in  
 <ins>Collision</ins>: should there be collisions between players  
 <ins>CommandsOnGameEnd</ins>: All the commands that should be executed at the end of the game  
