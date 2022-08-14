@@ -15,6 +15,7 @@
 * [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Config)
 * [**Permissions**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
 * [**Commands**](https://github.com/Joschma/-YMA-BlockParty/wiki/Command)
+* [**Power up**](https://github.com/Joschma/-YMA-BlockParty/wiki/Power-up)
 * [**Other Supported Plugins**](https://github.com/Joschma/-YMA-BlockParty/wiki/Other-supported-plugins)
 * [**ScoreBoard**](https://github.com/Joschma/-YMA-BlockParty/wiki/Scoreboard)
 * [**Language**](https://github.com/Joschma/-YMA-BlockParty/wiki/Language)
