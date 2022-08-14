@@ -1,5 +1,6 @@
 <ins>Reload</ins>: will reload the configs  
-<ins>Join</ins>: lets you join an arena  
+<ins>Join</ins>: lets you join an arena **OR** it will open you a gui to choose which arena you want to join  
+
   
 <ins>forcestart</ins> will start the game your in  
 <ins>Create <arena></ins>: make a new arena  
