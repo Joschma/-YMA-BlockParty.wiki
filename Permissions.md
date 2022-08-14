@@ -2,7 +2,7 @@ Here are all permission:
 1. <ins>"BlockParty.admin"</ins>:
     This permission gives access to all BlockParty commands
 2. <ins>"BlockParty.Player"</ins>:
-    This permission gives access to the command: `/bp join`
+    This permission gives access to the command: `/bp join` `/bp leave`
 3. <ins>"BlockParty.ChoseSong"</ins>:
     This permission gives access to open the song GUI to chose a song  
 
