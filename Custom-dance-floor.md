@@ -1,6 +1,7 @@
 ## Important information  
 The custom dance floor _**those not work with the 3D dance floor**_, because if the terrain evolve player can find them self stuck in blocks  
 After you created the custom dance floor you can delete them from your minecraft world they are saved in files  
+You can add as many as you want custom dance floors  
 
 # Add custom dance floor
 ## Video
