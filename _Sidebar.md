@@ -13,7 +13,7 @@
 
 **Information**
 * [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Config)
-* [**Permissions**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permission)
+* [**Permissions**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permissions)
 * [**Commands**](https://github.com/Joschma/-YMA-BlockParty/wiki/Command)
 * [**Power up**](https://github.com/Joschma/-YMA-BlockParty/wiki/Power-up)
 * [**Other Supported Plugins**](https://github.com/Joschma/-YMA-BlockParty/wiki/Other-supported-plugins)
