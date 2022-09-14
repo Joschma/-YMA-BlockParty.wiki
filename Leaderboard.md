@@ -1,7 +1,7 @@
 You will find here a detail description on the leader board:  
   
 # <ins>Image</ins>:
-You can replace the number with the player name
+You can replace the number with the player name or if you want to use %player_name% just remove the "%"
 <img src="https://i.ibb.co/ryG5G6j/leaderboard.png" width="750">
 
 # <ins>Text</ins>:
