@@ -8,4 +8,4 @@ This page is here to help you to use signs in [YMA] BlockParty
 To add a sign you can type the command: `/bp <arena> sign add`  
 
 ## Remove
-To add a sign you can type the command: `/bp <arena> sign remove`
+To remove a sign you can type the command: `/bp <arena> sign remove`
