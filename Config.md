@@ -1,53 +1,62 @@
 ---------------IMPORTANT---------------  
 After you have done all the changes you should do /blockparty reload  
 ---------------PowerUp---------------  
-<ins>Name</ins>: The name displayed above the power up  
-<ins>Duration</ins>: The duration of the effect given (in seconds)  
-<ins>LevelOf</ins>: The level of the effect given (It begins at 0)  
-<ins>RangeToCatch</ins>: the radius were the player can catch the power up  
-<ins>Head</ins>: The item put on the head of the power up  
+<ins>Duration</ins>: The time the power up will last  
+<ins>RangeToCatch</ins>: The distance needed to catch the power up  
+<ins>LevelOf</ins>: The level of the potion effect that will be given  
+<ins>Name</ins>: The name that people will see above power ups  
+<ins>Head</ins>: The block that people will see as the power up  
+<ins>PowerUps</ins>: The list of all the power up (you can remove some)  
 ---------------Settings--------------  
-<ins>Finished</ins>: is the arena opened to play  
+<ins>Finished</ins>: Is the party ready to be played  
+<ins>SongSetting</ins>: RANDOM --> players will not be able to chose the song. CHOOSE --> players can chose what song will be played  
+<ins>ChangeTime</ins>: Only in the waiting room the time of the day is going to change depending on the wait lobby timer  
+<ins>SaveInventory</ins>: Should the plugin save the inventory of the player and give it back at the end of the game  
+<ins>ClearInventory</ins>: If false players can keep their stuff in game  
+<ins>GiveSlimeBall</ins>: Should the plugin give the item to leave the game  
+<ins>HandleExp</ins>: Should the plugin save the exp of the player and give it back at the end of the game  
+<ins>GiveDye</ins>: Should the plugin give the item to hide other player  
 <ins>SongProvider</ins>: The plugin that will play the songs  
-<ins>SongSetting</ins>: can be RANDOM which means that the players will not be able to chose the song. Or it can be CHOOSE which means that the players can chose what song will be played  
-<ins>ChangeTime</ins>: the Minecraft time is going to change depending on the wait lobby timer  
-<ins>SaveInventory</ins>: should the plugin save the inventory of the player and give it back at the end of the game  
-<ins>ClearInventory</ins>:   
-<ins>GiveSlimeBall</ins>:   
-<ins>HandleExp</ins>:   
-<ins>GiveDye</ins>:   
-<ins>GiveBlock</ins>:   
-<ins>AllowPVP</ins>:   
-<ins>AutoRestart</ins>:   
-<ins>EnableLightnings</ins>:   
-<ins>EnablePowerUps</ins>: 
-<ins>EnableFireworksOnWin</ins>:   
-<ins>AllowJoinDuringGame</ins>:   
-<ins>EnableScoreboard</ins>:   
-<ins>OnlyCustomFloors</ins>:   
+<ins>GiveBlock</ins>: Should the plugin give the block that need to be stand on  
+<ins>AllowPVP</ins>: Can player attack other player  
+<ins>AutoRestart</ins>: Should the game start again after the end of it  
+<ins>EnableLightnings</ins>: Should the plugin shoot lightnings on the player death location  
+<ins>EnablePowerUps</ins>: Should all power ups be active  
+<ins>EnableFireworksOnWin</ins>: Should the plugin shoot fire works at the end of the game  
+<ins>AllowJoinDuringGame</ins>: Can people join the game as spectator  
+<ins>EnableScoreboard</ins>: Should the player have the scoreboard  
+<ins>OnlyCustomFloors</ins>: Play only with custom floors  
+<ins>RandomizeCustomFloor</ins>: Should the plugin swap the same colours for another one with custom floors  
+<ins>UseColourPalette</ins>: Should the plugin use only the colours in the colour palette  
+<ins>IsNoTitleBar</ins>: Disable the bar above the health  
+<ins>ShowColorNameInBarTitle</ins>: Should the name of the colour be displayed on the bar above the health  
+<ins>SmartRandomJoin</ins>: This will help to fill lobbies quicker  
+<ins>MaxMillisSecondPerTickToGenerateArenaDanceFloor</ins>: This should be dealt with caution</ins>: the time (in milli seconds) in which the plugin will place blocks ever tick. The greater the surface of your dance floor the bigger this number has to be. The max is 50  
 ----------------Game-----------------  
-<ins>ColourPalette</ins> A colour palette is a group of blocks that will be used for dance floor. You have to specify the round for each colour palette  
-<ins>GameModeOnDeath</ins>: when the player lose in which game mode should he be put in  
-<ins>Collision</ins>: should there be collisions between players  
-<ins>CommandsOnGameEnd</ins>: All the commands that should be executed at the end of the game  
-<ins>MaxPlayer</ins>: The maximum number of player that can play  
-<ins>MinPlayer</ins>: The minimum number of player to start a game  
-<ins>LobbyWaitTime</ins>: The time to wait before starting a game (in seconds)  
-<ins>AppreciateTime</ins>: The time to wait after a player won a game and before being teleported out of the game  
-<ins>RegenerateBlockTime</ins>: The time were all the other blocks have disappeared  
-<ins>WaitTimeBeforeGiveColorFirstRound</ins>: The time before giving the first color to stand on the first round  
-<ins>WaitTimeBeforeGiveColor</ins>: The time before giving the first color to stand on all the other rounds  
-<ins>TimeToRemoveFromRemoveFloorTime</ins>: The number of time (can be decimal) to reduce between the time the player has to go on a block before all other disappear after been given it  
-<ins>BaseRemoveFloorTime</ins>: The initial time between the time the player has to go on a block before all other disappear after been given it  
-<ins>MaxNumberOfRound</ins>: The maximum number of round that can be players  
-<ins>DanceFloorFloorMaterials</ins>: All the blocks that can be put as a dance floor block  
-<ins>RoundToSpawnPowerUp</ins>: Which round power ups should spawn  
-<ins>RoundToReduceTime</ins>: Which round reduce the RemoveFloorTime  
+<ins>Collision</ins>: Should player collide  
+<ins>MaxPlayer</ins>: What is the maximum of player in this arena  
+<ins>MinPlayer</ins>: What is the number of player necessary to start the lobby count down  
+<ins>LobbyCountDown</ins>: The length of the lobby count down until the game starts  
+<ins>TimeOnStageAfterWin</ins>: The time that winners stay on the dance floor  
+<ins>RegenerateBlockTime</ins>: The time that player have to stop dancing  
+<ins>WaitTimeBeforeGiveColorFirstRound</ins>: The time (only for the first round) that people have to wait to get the block they need to go on  
+<ins>WaitTimeBeforeGiveColor</ins>: For all the other round the time that people get to rest from the last time they stopped dancing  
+<ins>TimeReductionPerChosenLevel</ins>: The time that will be subtracted to each round (so that the time players have to go to the block is smaller)  
+<ins>InitialTimeToSearch</ins>: The time for the first round that people have to go on the block they have to  
+<ins>RoundToSpawnPowerUp</ins>: The rounds in which power ups will spawn  
+<ins>RoundToReduceTime</ins>: The round where the TimeReductionPerChosenLevel is going to be applied  
+<ins>CommandsOnGameEnd</ins>: All the command that will be executed at the end of each game  
+<ins>GameModeOnDeath</ins>: The game mode in which all spectator will be put  
+<ins>MaxNumberOfRound</ins>: The maximum number of round before all the remaining player will win  
+<ins>DanceFloorFloorMaterials</ins>: The list of all the blocks that could be in the dance floor  
 ----------------Sound----------------  
-<ins>Song Provider</ins>: The song provider is the plugin that will play the music for now there are only two</ins>: [MCJukebox](https</ins>://www.spigotmc.org/resources/mcjukebox.16024/) or [NoteBlockAPI](https</ins>://www.spigotmc.org/resources/noteblockapi.19287/)  
-[Path/Link]<ins>ToMusic</ins>: Is the musics that are going to be played in the game. The music can be chosen by the player  
-[Path/Link]<ins>ToStopMusic</ins>: The music that will be played when the blocks disappear  
+<ins>Song Provider</ins>: : The song provider is the plugin that will play the music for now there are only two</ins>: : [MCJukebox](https</ins>: ://www.spigotmc.org/resources/mcjukebox.16024/), [NoteBlockAPI](https</ins>: ://www.spigotmc.org/resources/noteblockapi.19287/) [OpenAudio](https://www.spigotmc.org/resources/openaudiomc-proximity-voice-chat-and-music-without-mods.30691/)  
+[Path/Link]<ins>ToMusic</ins>: : Is the musics that are going to be played in the game. The music can be chosen by the player  
+[Path/Link]<ins>ToStopMusic</ins>: : The music that will be played when the blocks disappear  
 ------------Cuboid & Spawn-----------  
 These parameters should not be touched unless you know what you are doing  
+<ins>CustomDanceFloorName</ins>: All the custom dance floors that can be played in this party  
 -----------------Other---------------  
-<ins>AllowedCommands</ins>: The command that can be executed will playing
+<ins>AllowedCommands</ins>: All the allowed command in game for all player  
+<ins>ScoreBoard</ins>: The scoreboard that every one can see on their right  
+<ins>Signs</ins>: All the signs that lead to this party
