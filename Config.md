@@ -51,8 +51,8 @@ After you have done all the changes you should do /blockparty reload
 <ins>DanceFloorFloorMaterials</ins>: The list of all the blocks that could be in the dance floor  
 ----------------Sound----------------  
 <ins>Song Provider</ins>: The song provider is the plugin that will play the music for now there are only two : [MCJukebox](https://www.spigotmc.org/resources/mcjukebox.16024/), [NoteBlockAPI](https://www.spigotmc.org/resources/noteblockapi.19287/), [OpenAudio](https://www.spigotmc.org/resources/openaudiomc-proximity-voice-chat-and-music-without-mods.30691/)  
-[Path/Link] <ins>ToMusic</ins>: : Is the musics that are going to be played in the game. The music can be chosen by the player  
-[Path/Link] <ins>ToStopMusic</ins>: : The music that will be played when the blocks disappear  
+[Path/Link] <ins>ToMusic</ins>: Is the musics that are going to be played in the game. The music can be chosen by the player  
+[Path/Link] <ins>ToStopMusic</ins>: The music that will be played when the blocks disappear  
 ------------Cuboid & Spawn-----------  
 These parameters should not be touched unless you know what you are doing  
 <ins>CustomDanceFloorName</ins>: All the custom dance floors that can be played in this party  
