@@ -54,9 +54,11 @@ After you have done all the changes you should do /blockparty reload
 [Path/Link] <ins>ToMusic</ins>: Is the musics that are going to be played in the game. The music can be chosen by the player  
 [Path/Link] <ins>ToStopMusic</ins>: The music that will be played when the blocks disappear  
 ------------Cuboid & Spawn-----------  
-These parameters should not be touched unless you know what you are doing  
+<ins>WinDanceFloor</ins>: The custom dance floor that will will be loaded when player win
+<ins>WaitDanceFloor</ins>: The custom dance floor that will will be loaded when player are waiting for other players
 <ins>CustomDanceFloorName</ins>: All the custom dance floors that can be played in this party  
 -----------------Other---------------  
 <ins>AllowedCommands</ins>: All the allowed command in game for all player  
 <ins>ScoreBoard</ins>: The scoreboard that every one can see on their right  
 <ins>Signs</ins>: All the signs that lead to this party
+<ins>SignDisplay</ins>: What will be seen on signs for this arena
