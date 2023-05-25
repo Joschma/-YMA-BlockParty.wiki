@@ -1,3 +1,4 @@
+# Arena config:
 ---------------IMPORTANT---------------  
 After you have done all the changes you should do /blockparty reload  
 ---------------PowerUp---------------  
@@ -62,3 +63,7 @@ After you have done all the changes you should do /blockparty reload
 <ins>ScoreBoard</ins>: The scoreboard that every one can see on their right  
 <ins>Signs</ins>: All the signs that lead to this party
 <ins>SignDisplay</ins>: What will be seen on signs for this arena
+
+# General config:
+
+# [Colourlanguage](https://github.com/Joschma/-YMA-BlockParty/wiki/Language/)
