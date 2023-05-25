@@ -67,5 +67,4 @@ The exit spawn is where player will be teleported once the game finished
 # Optional  
 1. [Custom dance floors](https://github.com/Joschma/-YMA-BlockParty/wiki/Custom-dance-floor)
 2. [Signs](https://github.com/Joschma/-YMA-BlockParty/wiki/Signs)
-3. [Song provider](https://github.com/Joschma/-YMA-BlockParty/wiki/Music-Song/song-provider)
-4. [Song setting](https://github.com/Joschma/-YMA-BlockParty/wiki/Music-Song/song-setting)
+3. [Songs](https://github.com/Joschma/-YMA-BlockParty/wiki/Music-Song)
