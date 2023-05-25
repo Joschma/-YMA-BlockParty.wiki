@@ -65,7 +65,7 @@ After you have done all the changes you should do /blockparty reload
 <ins>SignDisplay</ins>: What will be seen on signs for this arena
 
 # General config:
-<ins>Prefix</ins>: The text that will be displayed at the begging of each message for this plugin
+<ins>Prefix</ins>: The text that will be displayed at the begging of each message for this plugin  
 <ins>Aliases</ins>: The command that you can use for accessing the plugin
 
 # [Colourlanguage](https://github.com/Joschma/-YMA-BlockParty/wiki/Language/)
