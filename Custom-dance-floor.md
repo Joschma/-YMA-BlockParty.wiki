@@ -27,4 +27,7 @@ Simply execute the command `/bp <arena> customDanceFloor remove <theNameOfTheCus
 1. To create the custom dance floor you need to first execute the commmand `/bp customDanceFloor create <NameOfTheDanceFloor>`  
 2. Then you have to select the zone that will make your custom dance floor with the given stick.
 # Delete custom dance floor
-Simply execute the command `/bp customDanceFloor delete <theNameOfTheCustomDanceFloor>`
+Simply execute the command `/bp customDanceFloor delete <theNameOfTheCustomDanceFloor>`  
+# Win and Wait dance floor
+1. A wait dance floor is a dance floor that will be generated when player will wait in the lobby room. And win is when player win.  
+2. If you want to <ins>add</ins> one of these dance floor you have to go in the <b>config</b> file of the arena and go to the section Cuboid then add a name of an already existing custom dance floor!
