@@ -12,7 +12,7 @@
 * [**LeaderBoard**](https://github.com/Joschma/-YMA-BlockParty/wiki/Leaderboard)
 
 **Information**
-* [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Config)
+* [**Config**](https://github.com/Joschma/-YMA-BlockParty/wiki/Configs)
 * [**Permissions**](https://github.com/Joschma/-YMA-BlockParty/wiki/Permissions)
 * [**Commands**](https://github.com/Joschma/-YMA-BlockParty/wiki/Commands)
 * [**Power up**](https://github.com/Joschma/-YMA-BlockParty/wiki/Power-up)
