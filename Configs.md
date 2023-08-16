@@ -50,6 +50,11 @@ After you have done all the changes you should do /blockparty reload
 <ins>GameModeOnDeath</ins>: The game mode in which all spectator will be put  
 <ins>MaxNumberOfRound</ins>: The maximum number of round before all the remaining player will win  
 <ins>DanceFloorFloorMaterials</ins>: The list of all the blocks that could be in the dance floor  
+<ins>UseSameColourGroup</ins>: If true, all block of same colour will stay (for example if the block chosen is blue all blue block will stay)  
+<ins>Particles</ins>:  
+-<ins>Use</ins>: Should particles spawn  
+-<ins>Count</ins>: the number of particle spawn per block  
+-<ins>Size</ins>: the size of each particle  
 ----------------Sound----------------  
 <ins>Song Provider</ins>: The song provider is the plugin that will play the music for now there are only two : [MCJukebox](https://www.spigotmc.org/resources/mcjukebox.16024/), [NoteBlockAPI](https://www.spigotmc.org/resources/noteblockapi.19287/), [OpenAudio](https://www.spigotmc.org/resources/openaudiomc-proximity-voice-chat-and-music-without-mods.30691/)  
 [Path/Link] <ins>ToMusic</ins>: Is the musics that are going to be played in the game. The music can be chosen by the player  
