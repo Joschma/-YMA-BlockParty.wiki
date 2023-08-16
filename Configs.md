@@ -10,7 +10,9 @@ After you have done all the changes you should do /blockparty reload
 <ins>PowerUps</ins>: The list of all the power up (you can remove some)  
 ---------------Settings--------------  
 <ins>Finished</ins>: Is the party ready to be played  
-<ins>SongSetting</ins>: RANDOM --> players will not be able to chose the song. CHOOSE --> players can chose what song will be played  
+<ins>SongSetting</ins>:  
+-RANDOM --> players will not be able to chose the song.  
+-CHOOSE --> players can chose what song will be played  
 <ins>ChangeTime</ins>: Only in the waiting room the time of the day is going to change depending on the wait lobby timer  
 <ins>SaveInventory</ins>: Should the plugin save the inventory of the player and give it back at the end of the game  
 <ins>ClearInventory</ins>: If false players can keep their stuff in game  
