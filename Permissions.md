@@ -1,5 +1,5 @@
 Here are all permission:
-1. <ins>"BlockParty.admin"</ins>:
+1. <ins>"BlockParty.Admin"</ins>:
     This permission gives access to all BlockParty commands
 2. <ins>"BlockParty.Player"</ins>:
     This permission gives access to the command: `/bp join` `/bp leave`
