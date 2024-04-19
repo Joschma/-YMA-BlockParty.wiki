@@ -7,5 +7,7 @@ Here are all permission:
     This permission gives access to open the song GUI to chose a song  
 4. <ins>"BlockParty.VIP"</ins>:
     Player can join a full game  
+5. <ins>"BlockParty.ForceStart"</ins>:
+    Player type the command /bp forcestart  
 
-![helpPermission](https://user-images.githubusercontent.com/46197750/175769013-64b9d7ec-4c79-47a2-a4e5-46fa6b3668d3.PNG)
+To see all permission in game type /bp permission
